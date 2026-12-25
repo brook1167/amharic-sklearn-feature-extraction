@@ -42,6 +42,7 @@ Jupyter Notebook
 
 Repository Structure
 
+```text
 amharic-sklearn-feature-extraction/
 │
 ├── notebooks/
@@ -50,3 +51,4 @@ amharic-sklearn-feature-extraction/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+```
